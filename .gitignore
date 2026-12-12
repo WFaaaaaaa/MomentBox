@@ -1,0 +1,20 @@
+*.iml
+.gradle/
+local.properties
+.idea/
+.DS_Store
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# 签名文件绝不入库
+keystore.properties
+*.jks
+*.keystore
+
+# 签名材料绝不出现在仓库里
+*.p12
+*.b64
+pass.txt
