@@ -18,11 +18,11 @@ enum class ExpiryOption(val millis: Long?) {
     val isPreset: Boolean get() = this != CUSTOM
 
     companion object {
-        val PRESETS: List<ExpiryOption> = entries.filter { it.isPreset }
+        val PRESETS: List<ExpiryOption> = ExpiryOption.entries.filter { it.isPreset }
         val DEFAULT: ExpiryOption = DAY_7
 
         fun fromStorage(raw: String?): ExpiryOption =
-            entries.firstOrNull { it.name.equals(raw, ignoreCase = true) } ?: DEFAULT
+            ExpiryOption.entries.firstOrNull { it.name.equals(raw, ignoreCase = true) } ?: DEFAULT
     }
 }
 
@@ -35,7 +35,7 @@ enum class ReminderOption(val offsetBeforeExpiry: Long?) {
 
     companion object {
         fun fromStorage(raw: String?): ReminderOption =
-            entries.firstOrNull { it.name.equals(raw, ignoreCase = true) } ?: HOUR_1_BEFORE
+            ReminderOption.entries.firstOrNull { it.name.equals(raw, ignoreCase = true) } ?: HOUR_1_BEFORE
     }
 }
 
@@ -44,7 +44,7 @@ enum class ThemeMode {
 
     companion object {
         fun fromStorage(raw: String?): ThemeMode =
-            entries.firstOrNull { it.name.equals(raw, ignoreCase = true) } ?: SYSTEM
+            ThemeMode.entries.firstOrNull { it.name.equals(raw, ignoreCase = true) } ?: SYSTEM
     }
 }
 

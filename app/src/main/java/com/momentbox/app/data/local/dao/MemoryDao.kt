@@ -38,10 +38,9 @@ interface MemoryDao {
               ORDER BY a.sortOrder ASC LIMIT 1) AS coverPath
         FROM memory m
         WHERE m.id = :id
-        LIMIT 1
         """,
     )
-    fun observeById(id: String): Flow<MemoryRow?>
+    fun observeById(id: String): Flow<List<MemoryRow>>
 
     @Query("SELECT * FROM memory WHERE id = :id LIMIT 1")
     suspend fun findById(id: String): MemoryEntity?

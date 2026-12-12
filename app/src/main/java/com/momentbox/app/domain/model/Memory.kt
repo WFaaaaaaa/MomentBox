@@ -6,7 +6,7 @@ enum class RecordType {
 
     companion object {
         fun fromStorage(raw: String?): RecordType =
-            entries.firstOrNull { it.name.equals(raw, ignoreCase = true) } ?: TEXT
+            RecordType.entries.firstOrNull { it.name.equals(raw, ignoreCase = true) } ?: TEXT
     }
 }
 
@@ -21,7 +21,7 @@ enum class MemoryStatus {
 
     companion object {
         fun fromStorage(raw: String?): MemoryStatus =
-            entries.firstOrNull { it.name.equals(raw, ignoreCase = true) } ?: ACTIVE
+            MemoryStatus.entries.firstOrNull { it.name.equals(raw, ignoreCase = true) } ?: ACTIVE
     }
 }
 

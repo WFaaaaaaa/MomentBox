@@ -30,7 +30,7 @@ class MemoryRepositoryImpl(
         memoryDao.observeActive().map { rows -> rows.map { it.toDomain() } }
 
     override fun observeById(id: String): Flow<Memory?> =
-        memoryDao.observeById(id).map { row -> row?.toDomain() }
+        memoryDao.observeById(id).map { rows -> rows.firstOrNull()?.toDomain() }
 
     override suspend fun countActive(now: Long): Int = memoryDao.countActive(now)
 
