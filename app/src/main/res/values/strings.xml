@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">念匣</string>
+    <string name="brand_name">念匣</string>
+    <string name="brand_tagline">让每条记忆有自己的生命周期</string>
+
+    <!-- 底部导航 -->
+    <string name="nav_home">首页</string>
+    <string name="nav_timeline">时间线</string>
+    <string name="nav_search">搜索</string>
+    <string name="nav_profile">我的</string>
+
+    <!-- 首页 -->
+    <string name="greeting_morning">早上好</string>
+    <string name="greeting_noon">中午好</string>
+    <string name="greeting_afternoon">下午好</string>
+    <string name="greeting_evening">晚上好</string>
+    <string name="home_active_count">%1$d 条有效记忆</string>
+    <string name="home_active_count_empty">暂时没有有效记忆</string>
+    <string name="home_quick_add">记一笔</string>
+    <string name="home_quick_photo">图片</string>
+    <string name="home_quick_audio">语音</string>
+    <string name="home_section_active">当前记忆</string>
+    <string name="home_category_all">全部</string>
+    <string name="home_empty_title">还没有需要收纳的记忆</string>
+    <string name="home_empty_desc">把那些暂时不想忘记的事，交给念匣。</string>
+    <string name="home_empty_action">记下第一条</string>
+    <string name="home_filter_empty_title">这个分类暂时是空的</string>
+    <string name="home_filter_empty_desc">换一个分类看看，或者新记一条。</string>
+    <string name="home_settings">设置</string>
+
+    <!-- 剩余时间 -->
+    <string name="remain_permanent">永久保存</string>
+    <string name="remain_days">%1$d 天后归档</string>
+    <string name="remain_hours">%1$d 小时后归档</string>
+    <string name="remain_minutes">还剩 %1$d 分钟</string>
+    <string name="remain_soon">即将归档</string>
+    <string name="remain_archived">已归档</string>
+
+    <!-- 快速记录 -->
+    <string name="quick_add_title">快速记一笔</string>
+    <string name="quick_add_hint">停车位 B2-108、取件码 8823……</string>
+    <string name="quick_add_category">分类</string>
+    <string name="quick_add_expiry">有效期</string>
+    <string name="quick_add_save">存入念匣</string>
+    <string name="quick_add_saved">已收纳，%1$s</string>
+    <string name="quick_add_empty_toast">写点什么再保存</string>
+    <string name="quick_add_failed">保存失败，请重试</string>
+
+    <!-- 有效期 -->
+    <string name="expiry_h1">1 小时</string>
+    <string name="expiry_h6">6 小时</string>
+    <string name="expiry_h12">12 小时</string>
+    <string name="expiry_d1">1 天</string>
+    <string name="expiry_d3">3 天</string>
+    <string name="expiry_d7">7 天</string>
+    <string name="expiry_d30">30 天</string>
+    <string name="expiry_forever">永久</string>
+    <string name="expiry_custom">自定义</string>
+
+    <!-- 详情 -->
+    <string name="detail_title">记忆详情</string>
+    <string name="detail_created">创建于 %1$s</string>
+    <string name="detail_expires_at">到期 %1$s</string>
+    <string name="detail_created_label">创建于</string>
+    <string name="detail_expires_label">到期时间</string>
+    <string name="detail_archived_banner">这条记忆已经归档，仍会一直保留</string>
+    <string name="detail_deleted">已移入回收站</string>
+    <string name="detail_pin">置顶</string>
+    <string name="detail_unpin">取消置顶</string>
+    <string name="detail_not_found">这条记忆不存在或已被删除</string>
+
+    <!-- 通用 -->
+    <string name="action_cancel">取消</string>
+    <string name="action_confirm">确定</string>
+    <string name="action_delete">删除</string>
+    <string name="action_back">返回</string>
+    <string name="action_edit">编辑</string>
+    <string name="action_more">更多</string>
+    <string name="action_undo">撤销</string>
+    <string name="action_retry">重试</string>
+    <string name="delete_dialog_title">删除这条记忆？</string>
+    <string name="delete_dialog_message">会移入回收站，30 天内可以恢复。</string>
+
+    <!-- 占位页 -->
+    <string name="placeholder_timeline_title">时间线</string>
+    <string name="placeholder_timeline_desc">按今天、昨天、最近 7 天浏览所有记忆，第四阶段上线。</string>
+    <string name="placeholder_search_title">搜索</string>
+    <string name="placeholder_search_desc">全文搜索标题、内容、标签和分类，第四阶段上线。</string>
+
+    <!-- 我的 -->
+    <string name="profile_title">我的</string>
+    <string name="profile_section_appearance">外观</string>
+    <string name="profile_theme_system">跟随系统</string>
+    <string name="profile_theme_light">浅色</string>
+    <string name="profile_theme_dark">深色</string>
+    <string name="profile_section_about">关于</string>
+    <string name="profile_version">版本 %1$s</string>
+    <string name="profile_local_only">记录只存在这一台手机上</string>
+    <string name="profile_section_debug">调试</string>
+    <string name="profile_seed_demo">插入 3 条示例记忆</string>
+    <string name="profile_seed_cleared">已清空全部本地数据</string>
+    <string name="profile_clear_all">清空全部数据</string>
+    <string name="profile_seed_done">示例记忆已插入</string>
+
+    <!-- 分类（数据库种子用的名称，界面显示直接取数据库） -->
+    <string name="category_life">生活</string>
+    <string name="category_travel">出行</string>
+    <string name="category_express">快递</string>
+    <string name="category_shopping">购物</string>
+    <string name="category_work">工作</string>
+    <string name="category_other">其他</string>
+</resources>

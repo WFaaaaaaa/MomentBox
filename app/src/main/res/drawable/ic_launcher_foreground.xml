@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- 半开的匣子：两条开盖线 + 一个盒身 + 中间一枚标记 -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,50 L42,38"
+        android:strokeColor="#7A9CC6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M74,50 L66,38"
+        android:strokeColor="#7A9CC6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M34,50 H74 V75 A3,3 0 0 1 71,78 H37 A3,3 0 0 1 34,75 Z"
+        android:strokeColor="#7A9CC6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+    <path
+        android:fillColor="#7A9CC6"
+        android:pathData="M49.5,63 A4.5,4.5 0 1 1 58.5,63 A4.5,4.5 0 1 1 49.5,63 Z" />
+</vector>
